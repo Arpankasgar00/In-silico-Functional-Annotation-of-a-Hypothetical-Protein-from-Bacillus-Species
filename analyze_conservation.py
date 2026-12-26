@@ -63,7 +63,7 @@ summary = f"""PROTEIN CONSERVATION ANALYSIS
 ================================
 Sequences: {len(sequences)}
 Alignment positions: {len(rows)}
-Mean sequence identity: {sum(scores)/len(scores):.2f}%
+Mean column consensus identity: {sum(scores)/len(scores):.2f}%
 Fully conserved positions: {len(fully)}
 Variable positions: {len(variable)}
 
@@ -79,7 +79,7 @@ Variable positions:
 plt.figure(figsize=(14, 5))
 plt.plot([r["position"] for r in rows], scores)
 plt.xlabel("Alignment Position")
-plt.ylabel("Sequence Identity (%)")
+plt.ylabel("Column Consensus Identity (%)")
 plt.title("Five-Protein Conservation Profile")
 plt.ylim(0, 105)
 plt.tight_layout()

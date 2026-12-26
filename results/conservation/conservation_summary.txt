@@ -2,7 +2,7 @@ PROTEIN CONSERVATION ANALYSIS
 ================================
 Sequences: 5
 Alignment positions: 372
-Mean sequence identity: 96.83%
+Mean column consensus identity: 96.83%
 Fully conserved positions: 328
 Variable positions: 44
 
