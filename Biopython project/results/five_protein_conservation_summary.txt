@@ -9,6 +9,6 @@ Variable positions: 44
 Variable positions in residues 1-20: 5
 Variable positions in residues 21-372: 39
 
-Conserved motifs:
-AGC: residues 19-21
-HETAH: residues 210-214
+Conserved sequence regions:
+VAGC: residues 18-21 (within the predicted N-terminal signal peptide region; conservation does not establish a functional motif)
+HETAH: residues 210-214 (conserved HExxH sequence pattern; functional significance remains unresolved)

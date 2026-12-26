@@ -1,4 +1,4 @@
-﻿STRUCTURAL ANALYSIS REPORT
+STRUCTURAL ANALYSIS REPORT
 ==========================
 
 Target protein: WP_070145234.1
@@ -7,7 +7,7 @@ Organism: Bacillus species
 
 1. STRUCTURE VALIDATION
 -----------------------
-File: homolog_structure.cif
+File: target_model.cif
 Format: PDBx/mmCIF
 Chain: A
 Residues: 372

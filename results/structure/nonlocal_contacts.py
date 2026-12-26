@@ -1,7 +1,7 @@
 import shlex, math
 from pathlib import Path
 
-lines = (Path(__file__).parent / "homolog_structure.cif").read_text().splitlines()
+lines = (Path(__file__).parent / "target_model.cif").read_text().splitlines()
 headers, atoms = [], []
 
 for line in lines:

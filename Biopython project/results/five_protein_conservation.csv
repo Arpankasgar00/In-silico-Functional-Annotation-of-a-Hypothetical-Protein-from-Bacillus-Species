@@ -1,4 +1,4 @@
-Query_position,Query_amino_acid,Identical_sequences,Conservation_percent,Amino_acid_distribution,Status
+Query_position,Query_amino_acid,Consensus_residue_count,Conservation_percent,Amino_acid_distribution,Status
 1,M,5,100.0,M:5,100% conserved
 2,K,5,100.0,K:5,100% conserved
 3,E,3,60.0,E:3; K:2,Below 80% conserved

@@ -1,0 +1,40 @@
+{
+  "INFO": {
+    "failedjobs": 0,
+    "size": 1
+  },
+  "CSV_FILE": "/services/SignalP-6.0/tmp/6B3022F300255AB5BF56F9A8/prediction_results.txt",
+  "MATURE_FILE": "/services/SignalP-6.0/tmp/6B3022F300255AB5BF56F9A8/processed_entries.fasta",
+  "GFF_FILE": "/services/SignalP-6.0/tmp/6B3022F300255AB5BF56F9A8/output.gff3",
+  "ZIP_FILE": "/services/SignalP-6.0/tmp/6B3022F300255AB5BF56F9A8/output_all_results.zip",
+  "SEQUENCES": {
+    "WP_070145234.1": {
+      "Name": "WP_070145234.1",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6B3022F300255AB5BF56F9A8/output_WP_070145234_1_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6B3022F300255AB5BF56F9A8/output_WP_070145234_1_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B3022F300255AB5BF56F9A8/output_WP_070145234_1_plot.txt",
+      "Prediction": "Lipoprotein signal peptide (Sec/SPII)",
+      "Likelihood": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": "Cleavage site between pos. 20 and 21. Probability 0.997169"
+    }
+  },
+  "FORMAT": "all",
+  "ORG": "other",
+  "MODE": "slow-sequential",
+  "REGION_GFF_FILE": "/services/SignalP-6.0/tmp/6B3022F300255AB5BF56F9A8/region_output.gff3"
+}

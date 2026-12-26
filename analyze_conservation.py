@@ -33,7 +33,11 @@ for i in range(lengths.pop()):
     if not counts:
         continue
 
-    consensus, count = counts.most_common(1)[0]
+    count = max(counts.values())
+    consensus_residues = sorted(
+        residue for residue, n in counts.items() if n == count
+    )
+    consensus = "/".join(consensus_residues)
     identity = count / len(valid) * 100
 
     entropy = -sum(
@@ -44,6 +48,7 @@ for i in range(lengths.pop()):
     rows.append({
         "position": i + 1,
         "consensus": consensus,
+        "consensus_tie": len(consensus_residues) > 1,
         "identity_percent": round(identity, 2),
         "entropy_bits": round(entropy, 4),
         "gap_count": len(residues) - len(valid),
@@ -58,6 +63,7 @@ with (out / "conservation_analysis.csv").open("w", newline="") as f:
 scores = [r["identity_percent"] for r in rows]
 fully = [r["position"] for r in rows if r["identity_percent"] == 100]
 variable = [r["position"] for r in rows if r["identity_percent"] < 100]
+tied = [r["position"] for r in rows if r["consensus_tie"]]
 
 summary = f"""PROTEIN CONSERVATION ANALYSIS
 ================================
@@ -66,6 +72,10 @@ Alignment positions: {len(rows)}
 Mean column consensus identity: {sum(scores)/len(scores):.2f}%
 Fully conserved positions: {len(fully)}
 Variable positions: {len(variable)}
+Positions with tied consensus: {len(tied)}
+
+Tied consensus positions:
+{tied}
 
 Fully conserved positions:
 {fully}
