@@ -1,0 +1,373 @@
+Query_position,Query_amino_acid,Consensus_residue_count,Conservation_percent,Amino_acid_distribution,Status
+1,M,5,100.0,M:5,100% conserved
+2,K,5,100.0,K:5,100% conserved
+3,E,3,60.0,E:3; K:2,Below 80% conserved
+4,L,5,100.0,L:5,100% conserved
+5,Y,5,100.0,Y:5,100% conserved
+6,G,5,100.0,G:5,100% conserved
+7,K,5,100.0,K:5,100% conserved
+8,L,5,100.0,L:5,100% conserved
+9,V,4,80.0,M:1; V:4,At least 80% conserved
+10,C,5,100.0,C:5,100% conserved
+11,F,5,100.0,F:5,100% conserved
+12,I,3,60.0,I:3; M:2,Below 80% conserved
+13,I,3,60.0,I:3; L:2,Below 80% conserved
+14,S,5,100.0,S:5,100% conserved
+15,I,3,60.0,I:3; T:2,Below 80% conserved
+16,G,5,100.0,G:5,100% conserved
+17,L,5,100.0,L:5,100% conserved
+18,V,5,100.0,V:5,100% conserved
+19,A,5,100.0,A:5,100% conserved
+20,G,5,100.0,G:5,100% conserved
+21,C,5,100.0,C:5,100% conserved
+22,D,5,100.0,D:5,100% conserved
+23,M,5,100.0,M:5,100% conserved
+24,A,3,60.0,A:3; S:2,Below 80% conserved
+25,E,5,100.0,E:5,100% conserved
+26,Q,5,100.0,Q:5,100% conserved
+27,T,5,100.0,T:5,100% conserved
+28,S,5,100.0,S:5,100% conserved
+29,K,4,80.0,K:4; Q:1,At least 80% conserved
+30,R,5,100.0,R:5,100% conserved
+31,E,5,100.0,E:5,100% conserved
+32,K,5,100.0,K:5,100% conserved
+33,K,5,100.0,K:5,100% conserved
+34,D,5,100.0,D:5,100% conserved
+35,V,5,100.0,V:5,100% conserved
+36,C,5,100.0,C:5,100% conserved
+37,E,5,100.0,E:5,100% conserved
+38,T,5,100.0,T:5,100% conserved
+39,T,5,100.0,T:5,100% conserved
+40,E,5,100.0,E:5,100% conserved
+41,E,3,60.0,E:3; G:2,Below 80% conserved
+42,C,5,100.0,C:5,100% conserved
+43,T,5,100.0,T:5,100% conserved
+44,Q,5,100.0,Q:5,100% conserved
+45,I,5,100.0,I:5,100% conserved
+46,G,5,100.0,G:5,100% conserved
+47,D,5,100.0,D:5,100% conserved
+48,K,5,100.0,K:5,100% conserved
+49,T,5,100.0,T:5,100% conserved
+50,L,5,100.0,L:5,100% conserved
+51,Q,5,100.0,Q:5,100% conserved
+52,K,5,100.0,K:5,100% conserved
+53,V,5,100.0,V:5,100% conserved
+54,Y,5,100.0,Y:5,100% conserved
+55,K,5,100.0,K:5,100% conserved
+56,Q,4,80.0,K:4; Q:1,At least 80% conserved
+57,I,5,100.0,I:5,100% conserved
+58,D,5,100.0,D:5,100% conserved
+59,G,5,100.0,G:5,100% conserved
+60,L,5,100.0,L:5,100% conserved
+61,S,5,100.0,S:5,100% conserved
+62,E,5,100.0,E:5,100% conserved
+63,L,5,100.0,L:5,100% conserved
+64,E,5,100.0,E:5,100% conserved
+65,V,5,100.0,V:5,100% conserved
+66,P,4,80.0,L:4; P:1,At least 80% conserved
+67,E,5,100.0,E:5,100% conserved
+68,D,5,100.0,D:5,100% conserved
+69,Y,5,100.0,Y:5,100% conserved
+70,D,5,100.0,D:5,100% conserved
+71,L,5,100.0,L:5,100% conserved
+72,E,5,100.0,E:5,100% conserved
+73,G,5,100.0,G:5,100% conserved
+74,N,4,80.0,H:4; N:1,At least 80% conserved
+75,S,5,100.0,S:5,100% conserved
+76,S,3,60.0,N:2; S:3,Below 80% conserved
+77,N,5,100.0,N:5,100% conserved
+78,D,5,100.0,D:5,100% conserved
+79,M,5,100.0,M:5,100% conserved
+80,K,5,100.0,K:5,100% conserved
+81,E,5,100.0,E:5,100% conserved
+82,A,5,100.0,A:5,100% conserved
+83,E,5,100.0,E:5,100% conserved
+84,M,3,60.0,I:2; M:3,Below 80% conserved
+85,K,5,100.0,K:5,100% conserved
+86,K,5,100.0,K:5,100% conserved
+87,E,3,60.0,E:3; K:2,Below 80% conserved
+88,D,5,100.0,D:5,100% conserved
+89,D,5,100.0,D:5,100% conserved
+90,E,5,100.0,E:5,100% conserved
+91,N,5,100.0,N:5,100% conserved
+92,Y,5,100.0,Y:5,100% conserved
+93,F,5,100.0,F:5,100% conserved
+94,F,5,100.0,F:5,100% conserved
+95,L,5,100.0,L:5,100% conserved
+96,A,5,100.0,A:5,100% conserved
+97,S,5,100.0,S:5,100% conserved
+98,Y,5,100.0,Y:5,100% conserved
+99,Y,5,100.0,Y:5,100% conserved
+100,I,5,100.0,I:5,100% conserved
+101,D,5,100.0,D:5,100% conserved
+102,G,5,100.0,G:5,100% conserved
+103,E,4,80.0,D:4; E:1,At least 80% conserved
+104,E,5,100.0,E:5,100% conserved
+105,I,5,100.0,I:5,100% conserved
+106,V,5,100.0,V:5,100% conserved
+107,D,5,100.0,D:5,100% conserved
+108,P,5,100.0,P:5,100% conserved
+109,Y,5,100.0,Y:5,100% conserved
+110,F,5,100.0,F:5,100% conserved
+111,E,4,80.0,D:4; E:1,At least 80% conserved
+112,K,5,100.0,K:5,100% conserved
+113,I,4,80.0,I:1; L:4,At least 80% conserved
+114,E,4,80.0,D:4; E:1,At least 80% conserved
+115,R,5,100.0,R:5,100% conserved
+116,K,5,100.0,K:5,100% conserved
+117,R,5,100.0,R:5,100% conserved
+118,L,5,100.0,L:5,100% conserved
+119,N,5,100.0,N:5,100% conserved
+120,K,5,100.0,K:5,100% conserved
+121,A,5,100.0,A:5,100% conserved
+122,F,5,100.0,F:5,100% conserved
+123,V,4,80.0,A:4; V:1,At least 80% conserved
+124,D,3,60.0,D:3; E:2,Below 80% conserved
+125,D,5,100.0,D:5,100% conserved
+126,K,5,100.0,K:5,100% conserved
+127,G,4,80.0,D:4; G:1,At least 80% conserved
+128,A,5,100.0,A:5,100% conserved
+129,E,4,80.0,E:1; K:4,At least 80% conserved
+130,E,5,100.0,E:5,100% conserved
+131,V,4,80.0,E:4; V:1,At least 80% conserved
+132,V,5,100.0,V:5,100% conserved
+133,L,5,100.0,L:5,100% conserved
+134,K,5,100.0,K:5,100% conserved
+135,Q,5,100.0,Q:5,100% conserved
+136,R,5,100.0,R:5,100% conserved
+137,K,4,80.0,K:1; Q:4,At least 80% conserved
+138,D,5,100.0,D:5,100% conserved
+139,R,5,100.0,R:5,100% conserved
+140,D,5,100.0,D:5,100% conserved
+141,Y,5,100.0,Y:5,100% conserved
+142,H,5,100.0,H:5,100% conserved
+143,E,5,100.0,E:5,100% conserved
+144,S,5,100.0,S:5,100% conserved
+145,L,5,100.0,L:5,100% conserved
+146,W,5,100.0,W:5,100% conserved
+147,E,5,100.0,E:5,100% conserved
+148,M,5,100.0,M:5,100% conserved
+149,Y,5,100.0,Y:5,100% conserved
+150,S,5,100.0,S:5,100% conserved
+151,T,5,100.0,T:5,100% conserved
+152,L,5,100.0,L:5,100% conserved
+153,I,5,100.0,I:5,100% conserved
+154,P,5,100.0,P:5,100% conserved
+155,T,2,40.0,A:2; T:1; V:2,Below 80% conserved
+156,K,5,100.0,K:5,100% conserved
+157,Y,5,100.0,Y:5,100% conserved
+158,R,5,100.0,R:5,100% conserved
+159,N,4,80.0,N:1; T:4,At least 80% conserved
+160,D,5,100.0,D:5,100% conserved
+161,I,5,100.0,I:5,100% conserved
+162,K,5,100.0,K:5,100% conserved
+163,E,5,100.0,E:5,100% conserved
+164,F,5,100.0,F:5,100% conserved
+165,D,5,100.0,D:5,100% conserved
+166,M,5,100.0,M:5,100% conserved
+167,V,5,100.0,V:5,100% conserved
+168,T,5,100.0,T:5,100% conserved
+169,D,5,100.0,D:5,100% conserved
+170,G,5,100.0,G:5,100% conserved
+171,Y,5,100.0,Y:5,100% conserved
+172,G,4,80.0,D:4; G:1,At least 80% conserved
+173,G,5,100.0,G:5,100% conserved
+174,V,4,80.0,I:4; V:1,At least 80% conserved
+175,V,5,100.0,V:5,100% conserved
+176,A,5,100.0,A:5,100% conserved
+177,H,5,100.0,H:5,100% conserved
+178,V,5,100.0,V:5,100% conserved
+179,M,5,100.0,M:5,100% conserved
+180,P,5,100.0,P:5,100% conserved
+181,S,5,100.0,S:5,100% conserved
+182,M,5,100.0,M:5,100% conserved
+183,E,5,100.0,E:5,100% conserved
+184,Y,5,100.0,Y:5,100% conserved
+185,P,5,100.0,P:5,100% conserved
+186,K,5,100.0,K:5,100% conserved
+187,E,5,100.0,E:5,100% conserved
+188,W,5,100.0,W:5,100% conserved
+189,T,5,100.0,T:5,100% conserved
+190,L,4,80.0,I:4; L:1,At least 80% conserved
+191,S,5,100.0,S:5,100% conserved
+192,L,5,100.0,L:5,100% conserved
+193,D,5,100.0,D:5,100% conserved
+194,T,5,100.0,T:5,100% conserved
+195,L,5,100.0,L:5,100% conserved
+196,D,5,100.0,D:5,100% conserved
+197,S,5,100.0,S:5,100% conserved
+198,A,5,100.0,A:5,100% conserved
+199,V,5,100.0,V:5,100% conserved
+200,N,5,100.0,N:5,100% conserved
+201,I,5,100.0,I:5,100% conserved
+202,D,5,100.0,D:5,100% conserved
+203,Q,5,100.0,Q:5,100% conserved
+204,L,4,80.0,L:1; V:4,At least 80% conserved
+205,I,4,80.0,I:1; M:4,At least 80% conserved
+206,K,5,100.0,K:5,100% conserved
+207,T,5,100.0,T:5,100% conserved
+208,L,5,100.0,L:5,100% conserved
+209,I,5,100.0,I:5,100% conserved
+210,H,5,100.0,H:5,100% conserved
+211,E,5,100.0,E:5,100% conserved
+212,T,5,100.0,T:5,100% conserved
+213,A,5,100.0,A:5,100% conserved
+214,H,5,100.0,H:5,100% conserved
+215,V,5,100.0,V:5,100% conserved
+216,L,5,100.0,L:5,100% conserved
+217,T,5,100.0,T:5,100% conserved
+218,L,5,100.0,L:5,100% conserved
+219,G,5,100.0,G:5,100% conserved
+220,H,5,100.0,H:5,100% conserved
+221,K,5,100.0,K:5,100% conserved
+222,Q,5,100.0,Q:5,100% conserved
+223,I,5,100.0,I:5,100% conserved
+224,P,5,100.0,P:5,100% conserved
+225,V,5,100.0,V:5,100% conserved
+226,N,5,100.0,N:5,100% conserved
+227,E,5,100.0,E:5,100% conserved
+228,K,5,100.0,K:5,100% conserved
+229,Y,5,100.0,Y:5,100% conserved
+230,L,5,100.0,L:5,100% conserved
+231,K,5,100.0,K:5,100% conserved
+232,A,5,100.0,A:5,100% conserved
+233,F,5,100.0,F:5,100% conserved
+234,E,5,100.0,E:5,100% conserved
+235,E,5,100.0,E:5,100% conserved
+236,D,5,100.0,D:5,100% conserved
+237,K,5,100.0,K:5,100% conserved
+238,N,4,80.0,D:4; N:1,At least 80% conserved
+239,I,5,100.0,I:5,100% conserved
+240,S,5,100.0,S:5,100% conserved
+241,S,5,100.0,S:5,100% conserved
+242,Y,5,100.0,Y:5,100% conserved
+243,Q,5,100.0,Q:5,100% conserved
+244,N,5,100.0,N:5,100% conserved
+245,K,5,100.0,K:5,100% conserved
+246,C,5,100.0,C:5,100% conserved
+247,K,5,100.0,K:5,100% conserved
+248,S,5,100.0,S:5,100% conserved
+249,L,5,100.0,L:5,100% conserved
+250,F,5,100.0,F:5,100% conserved
+251,L,5,100.0,L:5,100% conserved
+252,Q,5,100.0,Q:5,100% conserved
+253,E,5,100.0,E:5,100% conserved
+254,G,5,100.0,G:5,100% conserved
+255,C,5,100.0,C:5,100% conserved
+256,A,5,100.0,A:5,100% conserved
+257,K,5,100.0,K:5,100% conserved
+258,E,5,100.0,E:5,100% conserved
+259,S,5,100.0,S:5,100% conserved
+260,S,5,100.0,S:5,100% conserved
+261,Y,5,100.0,Y:5,100% conserved
+262,I,5,100.0,I:5,100% conserved
+263,N,4,80.0,K:1; N:4,At least 80% conserved
+264,Q,5,100.0,Q:5,100% conserved
+265,F,5,100.0,F:5,100% conserved
+266,H,3,60.0,H:3; Y:2,Below 80% conserved
+267,N,5,100.0,N:5,100% conserved
+268,L,4,80.0,L:4; S:1,At least 80% conserved
+269,F,5,100.0,F:5,100% conserved
+270,W,5,100.0,W:5,100% conserved
+271,K,5,100.0,K:5,100% conserved
+272,Q,4,80.0,P:4; Q:1,At least 80% conserved
+273,I,5,100.0,I:5,100% conserved
+274,E,4,80.0,D:4; E:1,At least 80% conserved
+275,Q,5,100.0,Q:5,100% conserved
+276,E,5,100.0,E:5,100% conserved
+277,W,5,100.0,W:5,100% conserved
+278,T,5,100.0,T:5,100% conserved
+279,E,5,100.0,E:5,100% conserved
+280,K,5,100.0,K:5,100% conserved
+281,K,5,100.0,K:5,100% conserved
+282,V,5,100.0,V:5,100% conserved
+283,E,5,100.0,E:5,100% conserved
+284,E,5,100.0,E:5,100% conserved
+285,S,5,100.0,S:5,100% conserved
+286,E,5,100.0,E:5,100% conserved
+287,E,5,100.0,E:5,100% conserved
+288,A,5,100.0,A:5,100% conserved
+289,Q,5,100.0,Q:5,100% conserved
+290,I,5,100.0,I:5,100% conserved
+291,A,4,80.0,A:1; E:4,At least 80% conserved
+292,F,5,100.0,F:5,100% conserved
+293,F,5,100.0,F:5,100% conserved
+294,K,5,100.0,K:5,100% conserved
+295,E,5,100.0,E:5,100% conserved
+296,K,5,100.0,K:5,100% conserved
+297,H,5,100.0,H:5,100% conserved
+298,D,4,80.0,D:1; G:4,At least 80% conserved
+299,E,5,100.0,E:5,100% conserved
+300,F,5,100.0,F:5,100% conserved
+301,V,5,100.0,V:5,100% conserved
+302,S,5,100.0,S:5,100% conserved
+303,L,5,100.0,L:5,100% conserved
+304,Y,5,100.0,Y:5,100% conserved
+305,G,5,100.0,G:5,100% conserved
+306,T,5,100.0,T:5,100% conserved
+307,A,4,80.0,A:1; T:4,At least 80% conserved
+308,N,5,100.0,N:5,100% conserved
+309,V,5,100.0,V:5,100% conserved
+310,A,5,100.0,A:5,100% conserved
+311,E,5,100.0,E:5,100% conserved
+312,D,5,100.0,D:5,100% conserved
+313,I,5,100.0,I:5,100% conserved
+314,A,5,100.0,A:5,100% conserved
+315,Y,4,80.0,D:4; Y:1,At least 80% conserved
+316,T,5,100.0,T:5,100% conserved
+317,F,5,100.0,F:5,100% conserved
+318,T,5,100.0,T:5,100% conserved
+319,T,4,80.0,A:4; T:1,At least 80% conserved
+320,F,5,100.0,F:5,100% conserved
+321,I,5,100.0,I:5,100% conserved
+322,L,5,100.0,L:5,100% conserved
+323,Q,5,100.0,Q:5,100% conserved
+324,D,5,100.0,D:5,100% conserved
+325,S,5,100.0,S:5,100% conserved
+326,K,5,100.0,K:5,100% conserved
+327,K,5,100.0,K:5,100% conserved
+328,V,5,100.0,V:5,100% conserved
+329,K,5,100.0,K:5,100% conserved
+330,E,5,100.0,E:5,100% conserved
+331,G,5,100.0,G:5,100% conserved
+332,T,5,100.0,T:5,100% conserved
+333,E,5,100.0,E:5,100% conserved
+334,L,5,100.0,L:5,100% conserved
+335,K,5,100.0,K:5,100% conserved
+336,Y,5,100.0,Y:5,100% conserved
+337,K,5,100.0,K:5,100% conserved
+338,K,5,100.0,K:5,100% conserved
+339,I,5,100.0,I:5,100% conserved
+340,D,2,40.0,A:2; D:1; V:2,Below 80% conserved
+341,F,5,100.0,F:5,100% conserved
+342,F,5,100.0,F:5,100% conserved
+343,Y,5,100.0,Y:5,100% conserved
+344,Q,5,100.0,Q:5,100% conserved
+345,F,5,100.0,F:5,100% conserved
+346,P,5,100.0,P:5,100% conserved
+347,E,5,100.0,E:5,100% conserved
+348,L,5,100.0,L:5,100% conserved
+349,V,5,100.0,V:5,100% conserved
+350,K,5,100.0,K:5,100% conserved
+351,M,5,100.0,M:5,100% conserved
+352,R,5,100.0,R:5,100% conserved
+353,A,5,100.0,A:5,100% conserved
+354,E,5,100.0,E:5,100% conserved
+355,V,5,100.0,V:5,100% conserved
+356,L,5,100.0,L:5,100% conserved
+357,A,5,100.0,A:5,100% conserved
+358,G,5,100.0,G:5,100% conserved
+359,L,5,100.0,L:5,100% conserved
+360,Y,5,100.0,Y:5,100% conserved
+361,D,5,100.0,D:5,100% conserved
+362,V,5,100.0,V:5,100% conserved
+363,S,5,100.0,S:5,100% conserved
+364,K,5,100.0,K:5,100% conserved
+365,T,5,100.0,T:5,100% conserved
+366,I,5,100.0,I:5,100% conserved
+367,E,5,100.0,E:5,100% conserved
+368,Q,5,100.0,Q:5,100% conserved
+369,P,5,100.0,P:5,100% conserved
+370,S,4,80.0,G:1; S:4,At least 80% conserved
+371,G,5,100.0,G:5,100% conserved
+372,H,5,100.0,H:5,100% conserved

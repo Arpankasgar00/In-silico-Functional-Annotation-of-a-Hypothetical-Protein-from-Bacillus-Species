@@ -1,0 +1,14 @@
+FIVE-PROTEIN CONSERVATION ANALYSIS
+=================================
+Sequences: 5
+Alignment length: 372 aa
+Fully conserved positions: 328
+Fully conserved percentage: 88.17%
+At least 80% conserved: 359
+Variable positions: 44
+Variable positions in residues 1-20: 5
+Variable positions in residues 21-372: 39
+
+Conserved sequence regions:
+VAGC: residues 18-21 (within the predicted N-terminal signal peptide region; conservation does not establish a functional motif)
+HETAH: residues 210-214 (conserved HExxH sequence pattern; functional significance remains unresolved)
