@@ -21,6 +21,27 @@ These findings support a possible recombinase-family association but do not esta
 6. InterProScan domain and signal peptide predictions.
 7. Preliminary examination of a computationally generated mmCIF model.
 
+## Repository Structure
+
+├── Biopython project/
+│   ├── data/          # Input protein sequence
+│   └── results/       # Original analysis outputs
+├── results/
+│   ├── conservation/  # Conservation analysis results
+│   └── structure/     # Structural analysis scripts and outputs
+├── analyze_conservation.py
+├── analyze_catalytic_motifs.py
+├── five_proteins_for_alignment.fasta
+├── five_protein_alignment.clustal
+├── WP_070145234.fasta
+└── README.md
+
+## Reproducibility
+
+The analysis scripts were developed in Python. Some analyses also require external bioinformatics tools and online databases, including NCBI BLAST, Clustal Omega, Phobius and InterProScan.
+
+Run the Python scripts from the repository root using a compatible Python environment. External analyses may require separate installation, database access or web-server submission.
+
 ## Structural Analysis
 The model contains 372 residues and matches the target sequence. The HETAH motif geometry was examined, and no metal atoms were detected.
 
