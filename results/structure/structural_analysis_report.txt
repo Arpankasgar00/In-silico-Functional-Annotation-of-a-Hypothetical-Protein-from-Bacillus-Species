@@ -75,8 +75,7 @@ Non-local residues within 5 Angstrom:
 157 TYR
 313 ILE
 
-These contacts indicate that the motif is situated
-within a compact structural environment in the model.
+These are proximity observations from a computationally generated model. Given the uncertain model provenance, they should not be interpreted as validated structural interactions.
 
 6. B-FACTOR STATISTICS
 ---------------------
@@ -92,9 +91,7 @@ independent verification.
 
 7. SCIENTIFIC INTERPRETATION
 ----------------------------
-The conserved HExxH motif and its structural
-environment are compatible with investigating
-a possible metalloprotease-related function.
+Although the conserved HExxH motif is compatible with a metalloprotease-related hypothesis, the strong sequence similarity to recombinase-family proteins provides a more direct basis for functional annotation. The motif alone does not establish metalloprotease activity.
 
 However, motif occurrence and computational
 structure alone cannot establish catalytic activity,
@@ -116,9 +113,5 @@ characterized proteins, and ideally biochemical evidence.
 
 CONCLUSION
 ----------
-The analysis confirms the presence of a conserved
-HExxH motif in a 372-residue computational structure.
-The findings support further investigation of a
-possible metalloprotease-related function but do not
-confirm this functional assignment.
+The analysis confirms the presence of a conserved HExxH motif in the 372-residue protein sequence and computationally generated model. However, the strong sequence similarity to recombinase-family proteins provides more direct evidence for functional annotation. The motif and structural observations alone do not establish metalloprotease activity, metal binding, or catalytic function. Experimental and independent structural validation would be required to resolve these possibilities.
 
