@@ -45,12 +45,6 @@ The analysis scripts were developed in Python. Some analyses also require extern
 
 Run the Python scripts from the repository root using a compatible Python environment. External analyses may require separate installation, database access or web-server submission.
 
-## Reproducibility
-
-The analysis scripts were developed in Python. Some analyses also require external bioinformatics tools and online databases, including NCBI BLAST, Clustal Omega, Phobius and InterProScan.
-
-Run the Python scripts from the repository root using a compatible Python environment. External analyses may require separate installation, database access or web-server submission.
-
 ## Structural Analysis
 The model contains 372 residues and matches the target sequence. The HETAH motif geometry was examined, and no metal atoms were detected.
 
