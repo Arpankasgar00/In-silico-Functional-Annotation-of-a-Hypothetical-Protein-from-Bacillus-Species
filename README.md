@@ -1,10 +1,10 @@
 ﻿# In-silico Functional Annotation of a Hypothetical Bacillus Protein
 
 ## Overview
-This project investigates the possible function of the 372-amino-acid protein WP_070145234.1 using sequence analysis, BLASTp, multiple sequence alignment, conservation analysis, motif searches and preliminary structural examination.
+This project investigates the possible function of the 372-amino-acid protein WP_070145234.1 using sequence analysis, BLAST, multiple sequence alignment, conservation analysis, motif searches and preliminary structural examination.
 
 ## Key Findings
-- BLASTp identified closely related Bacillus proteins annotated as recombinase family proteins.
+- BLAST identified closely related Bacillus proteins annotated as recombinase family proteins.
 - Five-protein alignment showed 96.83% mean column consensus identity.
 - 328 of 372 positions (88.17%) were fully conserved.
 - HETAH (positions 210-214), an HExxH motif, was found in all five sequences.
@@ -14,7 +14,7 @@ These findings support a possible recombinase-family association but do not esta
 
 ## Methods
 1. Protein sequence and physicochemical analysis.
-2. BLASTp homology search against NCBI nr.
+2. BLAST homology search against NCBI nr.
 3. Clustal Omega multiple sequence alignment.
 4. Conservation analysis using Python.
 5. Conserved motif identification.
@@ -37,4 +37,4 @@ The file is labelled FORGE-GENERATEDSTRUCTURE. Its precise generation method and
 Sequence similarity supports a possible relationship between WP_070145234.1 and Bacillus recombinase-family proteins. Further analysis and experimental validation are required to establish its molecular function.
 
 ## Tools
-Python, Biopython, NCBI BLASTp, Clustal Omega, InterProScan, Phobius, PROSITE and SUPERFAMILY.
+Python, Biopython, NCBI BLAST, Clustal Omega, InterProScan, Phobius, PROSITE and SUPERFAMILY.
