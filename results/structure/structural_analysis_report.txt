@@ -1,0 +1,124 @@
+﻿STRUCTURAL ANALYSIS REPORT
+==========================
+
+Target protein: WP_070145234.1
+Protein length: 372 amino acids
+Organism: Bacillus species
+
+1. STRUCTURE VALIDATION
+-----------------------
+File: homolog_structure.cif
+Format: PDBx/mmCIF
+Chain: A
+Residues: 372
+Atomic coordinate records: 3047
+
+The extracted structure sequence matches the target
+protein sequence.
+
+Structure provenance:
+The CIF header identifies the structure as
+FORGE-GENERATEDSTRUCTURE.
+
+This is a computationally generated model, not an
+experimentally determined homolog structure.
+The exact generation algorithm is not established
+by the available CIF metadata.
+
+2. CONSERVED MOTIF ANALYSIS
+---------------------------
+Motif: HExxH
+Observed sequence: HETAH
+Residues: 210-214
+
+The motif was identified in all five aligned
+protein sequences.
+
+3. HISTIDINE GEOMETRY
+---------------------
+His210 ND1 - His214 ND1: 6.10 Angstrom
+His210 ND1 - His214 NE2: 4.84 Angstrom
+His210 NE2 - His214 ND1: 4.78 Angstrom
+His210 NE2 - His214 NE2: 3.01 Angstrom
+
+These distances describe the generated model.
+They do not establish metal coordination.
+
+4. METAL ION SEARCH
+-------------------
+Metal atoms detected: 0
+
+No zinc or other searched metal ion was detected
+in the supplied structure file.
+
+5. MOTIF STRUCTURAL ENVIRONMENT
+-------------------------------
+Non-local residues within 5 Angstrom:
+
+218 LEU
+178 VAL
+206 LYS
+311 GLU
+315 TYR
+318 THR
+177 HIS
+314 ALA
+310 ALA
+149 TYR
+176 ALA
+153 ILE
+317 PHE
+351 MET
+219 GLY
+190 LEU
+188 TRP
+157 TYR
+313 ILE
+
+These contacts indicate that the motif is situated
+within a compact structural environment in the model.
+
+6. B-FACTOR STATISTICS
+---------------------
+Atoms analysed: 3047
+Minimum: 23.41
+Maximum: 97.61
+Mean: 78.36
+
+The CIF does not establish whether these values
+represent prediction confidence or another quantity.
+They must not be reported as pLDDT without
+independent verification.
+
+7. SCIENTIFIC INTERPRETATION
+----------------------------
+The conserved HExxH motif and its structural
+environment are compatible with investigating
+a possible metalloprotease-related function.
+
+However, motif occurrence and computational
+structure alone cannot establish catalytic activity,
+zinc binding, substrate specificity, or biological
+function.
+
+Further validation would require reliable domain
+annotation, structural comparison with experimentally
+characterized proteins, and ideally biochemical evidence.
+
+8. LIMITATIONS
+--------------
+- Structure is computationally generated.
+- Generation method is not established.
+- No metal ion is present in the supplied model.
+- No experimental activity data are available.
+- B-factor interpretation remains uncertain.
+- Structural predictions require independent validation.
+
+CONCLUSION
+----------
+The analysis confirms the presence of a conserved
+HExxH motif in a 372-residue computational structure.
+The findings support further investigation of a
+possible metalloprotease-related function but do not
+confirm this functional assignment.
+
