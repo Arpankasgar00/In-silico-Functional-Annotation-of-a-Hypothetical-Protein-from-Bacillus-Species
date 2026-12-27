@@ -15,7 +15,7 @@ The primary objective is to evaluate the available computational evidence for fu
 - A five-protein multiple sequence alignment showed 96.83% mean column consensus identity.
 - 328 of 372 alignment positions (88.17%) were fully conserved.
 - The HETAH sequence at positions 210–214, matching an HExxH pattern, was present in all five proteins.
-- SignalP 6.0 predicted a Sec/SPII lipoprotein signal peptide spanning residues 1–20, with a predicted lipid-modified cysteine at position 21 and cleavage probability of 0.997169.
+- SignalP 6.0 predicted a Sec/SPII lipoprotein signal peptide spanning residues 1–20, with a predicted cleavage site between residues 20 and 21 (Pr = 0.9972) and a lipid-modified cysteine at position 21.
 - The computationally generated structural model contains 372 residues and matches the target protein sequence.
 
 These findings support a possible relationship between the target protein and recombinase-family proteins. However, sequence similarity and computational predictions alone cannot establish its exact biochemical function.
